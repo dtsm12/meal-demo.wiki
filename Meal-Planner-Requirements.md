@@ -1,4 +1,5 @@
-* [[User Interface|Meal-Planner-Requirements#User Interface]]
+[User Interface] (Meal-Planner-Requirements#User Interface)
+[REST Web Service] (Meal-Planner-Requirements#REST Web Service)
 ----
 
 ## User Interface
