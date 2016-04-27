@@ -3,3 +3,4 @@ Applications & services are all built to the same requirements for an applicatio
 
 * [[Meal Planner Requirements]]
 * [[Rich Web Applications]]
+* [[REST Web Service]]
