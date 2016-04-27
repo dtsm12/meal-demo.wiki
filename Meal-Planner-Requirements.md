@@ -1,5 +1,9 @@
-[User Interface] (Meal-Planner-Requirements#User Interface)
-[REST Web Service] (Meal-Planner-Requirements#REST Web Service)
+Requirements that a meal demo client or server needs to implement.
+
+# Contents
+* [User Interface] (Meal-Planner-Requirements#User Interface)
+* [REST Web Service] (Meal-Planner-Requirements#REST Web Service)
+
 ----
 
 ## User Interface
