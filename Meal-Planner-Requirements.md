@@ -12,7 +12,7 @@
 * At the top of the list are buttons to refresh the list and create a new meal
 * Clicking the new button will show the meal editor dialog 
 * The meal editor dialog allows the new meal name to be edited
-* The meal editor will have save & cancel buttons
+* The meal editor will have save & close buttons
 
 ## REST Web Service
 
