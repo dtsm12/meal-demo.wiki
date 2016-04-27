@@ -13,3 +13,18 @@
 * Clicking the new button will show the meal editor dialog 
 * The meal editor dialog allows the new meal name to be edited
 * The meal editor will have save & cancel buttons
+
+## REST Web Service
+
+The following HTTP methods will be supported:
+* POST
+* GET
+* PUT
+* DELETE
+
+### Meals (_/meals_)
+
+ {
+  "id" : 1,
+  "name" : "foo"
+ }
