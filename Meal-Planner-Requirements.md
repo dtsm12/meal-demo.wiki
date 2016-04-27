@@ -2,7 +2,7 @@ Requirements that a meal demo client or server needs to implement.
 
 # Contents
 * [User Interface] (Meal-Planner-Requirements#user-interface)
-* [REST Web Service] (Meal-Planner-Requirements#res-web-service)
+* [REST Web Service] (Meal-Planner-Requirements#rest-web-service)
 
 ----
 
