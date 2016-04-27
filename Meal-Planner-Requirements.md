@@ -1,5 +1,8 @@
 ## User Interface
 
+### General
+* Any server communication errors should shown in a short-lived notification format
+
 ### Navigation
 * Contains application title
 * Contains button to get to "Meals" maintenance screen
